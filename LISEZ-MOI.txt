@@ -1,0 +1,25 @@
+SITE PHÉNIX ABHEM SOLUTIONS – GUIDE DE PUBLICATION (depuis Android, gratuit)
+
+CONTENU DU DOSSIER
+- index.html : toutes les pages du site (Accueil, Notre entreprise, Solutions BPO, Secteurs, Pourquoi l'Algérie, Qualité, Recrutement, Contact)
+- style.css  : les couleurs et le design (bleu nuit #0A1633, or #D4A021)
+- script.js  : les langues (FR / EN / AR avec affichage de droite à gauche), le menu et les formulaires
+
+COMMENT FONCTIONNENT LES FORMULAIRES
+Quand un visiteur clique sur "Envoyer", son application e-mail s'ouvre avec le message déjà écrit, adressé à abib_abdelmalek@yahoo.fr. Aucun service payant n'est nécessaire. Limite : le visiteur doit appuyer sur "Envoyer" dans sa messagerie, et le CV doit être joint par lui.
+
+PUBLIER LE SITE GRATUITEMENT (méthode Netlify Drop, la plus simple)
+1. Téléchargez le fichier phenix-abhem-site.zip sur votre téléphone.
+2. Ouvrez Chrome et allez sur : app.netlify.com/drop
+3. Créez un compte gratuit (avec votre e-mail ou Google) si le site le demande.
+4. Appuyez sur "Browse to upload" et choisissez le dossier ou le zip. Si le zip est refusé, décompressez-le d'abord avec l'application "Files by Google" et envoyez le dossier.
+5. Après quelques secondes, Netlify affiche une adresse du type xxxx.netlify.app : c'est votre site en ligne.
+6. Dans Site configuration > Change site name, choisissez un nom, par exemple phenix-abhem.netlify.app (s'il est libre).
+
+AUTRES OPTIONS GRATUITES : Cloudflare Pages, GitHub Pages.
+NOM DE DOMAINE PERSONNEL (phenixabhem.com) : payant (environ 10 à 15 € par an), pas obligatoire.
+
+MODIFIER LE SITE PLUS TARD
+Les prix et conditions de ces services peuvent changer : vérifiez sur leur site. Pour modifier un texte, redemandez-moi le changement dans Claude et je vous renvoie le fichier corrigé, puis vous republiez le dossier de la même façon.
+
+À AJOUTER PLUS TARD : le logo, des photos, vos vrais clients et certifications, uniquement quand ils existent et sont vérifiables.
